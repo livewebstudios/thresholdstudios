@@ -26,11 +26,11 @@
     "@fontsource/plus-jakarta-sans": "^5.3.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.4",
+    "astro": "^7.4.7",
     "gsap": "^3.15.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "satori": "^0.63.2",
+    "satori": "^0.65.0",
     "sharp": "^0.35.5"
   },
   "devDependencies": {
